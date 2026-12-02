@@ -166,3 +166,10 @@ enum ItemObtainFlags
 bool8 GetSetItemObtained(u16 item, enum ItemObtainFlags caseId);
 
 #endif // GUARD_OVERWORLD_H
+
+enum {
+    REGION_SCOTLAND,
+    REGION_ENGLAND_WALES,
+    REGION_IRELAND,
+    REGION_FLANDERS_NETHERLANDS
+};

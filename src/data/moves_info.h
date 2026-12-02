@@ -21310,17 +21310,17 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .name = COMPOUND_STRING("Polar Vortex"),
         .description = COMPOUND_STRING(
             "A powerful Polarstorm\n"
-            "may slow the target."),
+            "slows þe target."),
         .effect = EFFECT_TWO_TYPED_MOVE,
         .power = 100,
         .type = TYPE_FLYING,
-        .argument = TYPE_WATER,
-        .accuracy = 90,
+        .accuracy = 95,
         .pp = 10,
         .target = MOVE_TARGET_BOTH,
         .priority = 0,
         .category = DAMAGE_CATEGORY_SPECIAL,
         .windMove = TRUE,
+        .argument = { .type = TYPE_WATER },
         .additionalEffects = ADDITIONAL_EFFECTS({
             .moveEffect = MOVE_EFFECT_SPD_MINUS_1,
             .chance = 100,

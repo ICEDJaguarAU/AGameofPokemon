@@ -953,6 +953,7 @@ static const u16 sAltariaFormSpeciesIdTable[] = {
 };
 #endif //P_FAMILY_SWABLU
 
+
 #if P_FAMILY_FEEBAS
 static const u16 sMiloticFormSpeciesIdTable[] = {
     SPECIES_MILOTIC,
